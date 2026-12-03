@@ -1,0 +1,2 @@
+# Official MCP Python SDK. The [cli] extra provides the `mcp` command (mcp dev / mcp run).
+mcp[cli]==2.3.0
