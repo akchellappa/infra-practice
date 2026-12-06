@@ -1,6 +1,12 @@
 # Python virtual environments
 .venv/
 
-# Python bytecode
+# Python bytecode and test cache
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Generated SQLite datasets (rebuilt by mcp-server/data/generate.py)
+*.db
+*.db-journal
+*.db.tmp*
